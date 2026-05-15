@@ -1,0 +1,45 @@
+{
+  "name": "Imran Series — عمران سیریز",
+  "short_name": "Imran Series",
+  "description": "Pakistan's greatest Urdu spy novel series by Mazhar Kaleem MA. All 269+ novels free PDF download. عمران سیریز کے تمام ناول مفت ڈاؤنلوڈ کریں۔",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#22c55e",
+  "lang": "ur-PK",
+  "dir": "rtl",
+  "orientation": "portrait-primary",
+  "categories": ["books", "education", "entertainment"],
+  "screenshots": [
+    {
+      "src": "/og-image.png",
+      "type": "image/png",
+      "sizes": "2560x1436",
+      "form_factor": "wide"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
