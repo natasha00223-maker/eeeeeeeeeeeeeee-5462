@@ -1,4 +1,4 @@
-# robots.txt — imranseries.com
+# robots.txt — imranseries.online
 # Imran Series — عمران سیریز | Mazhar Kaleem MA
 
 User-agent: *
@@ -47,4 +47,4 @@ User-agent: SemrushBot
 Disallow: /
 
 # Sitemap location
-Sitemap: https://imranseries.com/sitemap.xml
+Sitemap: https://imranseries.online/sitemap.xml
